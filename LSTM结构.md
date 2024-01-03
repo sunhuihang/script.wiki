@@ -1,1 +1,0 @@
-https://github.com/sunhuihang/script/wiki/LSTM
