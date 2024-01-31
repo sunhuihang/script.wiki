@@ -1,6 +1,8 @@
 # 多源降水数据通用框架PDFN
 标题：A deep learning-based framework for multi-source precipitation fusion
+
 doi:https://doi.org/10.1016/j.rse.2023.113723
+
 使用3D-CNN块对4D输入提取时间空间特征，再将特征映射 给ConvLSTM块，以执行更严格的时空特征提取。
 
 batch normalization解决了梯度消失问题，数据增强和dropout解决由于降水数据集的高度不平衡(降水日数明显低于无降水日数时)而导致的过拟合。
