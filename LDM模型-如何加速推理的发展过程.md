@@ -2,7 +2,7 @@ LDM 是VAE跟diffusion的结合，最典型的应用是stable diffusion。
 
 ldm主要为3个部分组成，encode、diffusion、decode，encode+decode就是vae，encode后的 latent上使用diffusion，然后再用decode解码，目的就是在降维的latent空间上进行扩散，降低原本全尺寸diffusion所需的算力。
 
-早期 ，虽然ldm由原尺寸特征转为降维的latent进行上进行diffusion，已经大幅度提升了模型的推理速度，但ldm的推理速度的瓶颈仍然在latent的diffusion上，为了加速该diffusion，出现了使用dpmsolver 来加速采样的方法，其中包含ODE和OSE，目前常用的DDIM就是ODE的一阶情况，效果非常好，而DDPM是OSE的一阶情况。模型训练时 使用DDPM，推理时使用DDIM可以加速推理过程。
+早期 ，虽然ldm由原尺寸特征转为降维的latent进行上进行diffusion，已经大幅度提升了模型的推理速度，但ldm的推理速度的瓶颈仍然在latent的diffusion上，为了加速该diffusion，出现了使用dpmsolver 来加速采样的方法，其中包含ODE和SDE，目前常用的DDIM就是ODE的一阶情况，效果非常好，而DDPM是SDE的一阶情况。模型训练时 使用DDPM，推理时使用DDIM可以加速推理过程。
 
 此外，还有对于LDM模型进行蒸馏的LCM模型出现，即将diffusion模型进行蒸馏，减小模型参数量，从而提高推理速度，并且发展出来LCM-LoRA 在stable diffusion类的应用上可以即插即用，到这里极大程度降低了推理时diffusion部分的阻碍。
 
