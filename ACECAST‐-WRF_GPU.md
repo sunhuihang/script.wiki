@@ -74,6 +74,10 @@ cp $sample_real/namelist.input .
 
 ./acecast-advisor.sh --tool support-check  #运行来检查 namelist中的参数化方案是否都支持
 
+有不支持的选项会显示
+<img width="1133" height="807" alt="image" src="https://github.com/user-attachments/assets/97e1b8d4-0a38-4ce4-853a-496f14355cdb" />
+
+
 把namelist里的不支持的参数化都改成里面有的，然后再运行检查一遍就ok了
 
 <img width="1118" height="476" alt="image" src="https://github.com/user-attachments/assets/fe83b516-fdeb-48bc-af59-bb42ffc93264" />
