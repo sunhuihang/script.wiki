@@ -41,6 +41,12 @@ wget https://tqi-public.s3.us-east-2.amazonaws.com/distros/acecast-v4.0.2%2Blinu
 tar -xf acecast-v4.0.2+linux.x86_64.haswell.nvhpc24.3.tar.gz
 
 进入到/home/qixiang/sunhh/LIBRARIES/acecast-v4.0.2/acecast 其中run下面就是运行wrf的必要文件
+####################### 注意 把**lincense 放到这个run里面**，如果过期了，就要替换否则无法运行
+没有lincense或者过期，运行显示
+<img width="757" height="463" alt="image" src="https://github.com/user-attachments/assets/5ef2d5ad-0a6d-4764-a1dd-1ad6ba0dbfcd" />
+查看rsl.error.0000显示
+<img width="451" height="293" alt="image" src="https://github.com/user-attachments/assets/e1f314f5-6f20-4773-b005-99769688054e" />
+####################### 
 创建一个个例进行测试
 mkdir test 
 cd test
@@ -55,5 +61,7 @@ mpirun -np 32 ./real.exe #32可以改成合适的并行核心数，可以直接�
 <img width="838" height="710" alt="image" src="https://github.com/user-attachments/assets/ce89daf5-dc5a-4455-b78d-8f564973c65f" />
 或者用tail -n 5 rsl.error.0000 看看有没有 SUCCESS
 <img width="676" height="105" alt="image" src="https://github.com/user-attachments/assets/52936587-d3ac-42af-aefd-eb5b72ced3da" />
+
 用mpirun [MPIRUN_OPTIONS] gpu-launch.sh [--gpu-list GPU_LIST] acecast.exe 来指定运行gpu版的wrf
+
 mpirun -n 4 ./gpu-launch.sh ./acecast.exe
