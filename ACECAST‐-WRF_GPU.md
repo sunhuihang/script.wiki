@@ -41,8 +41,10 @@ wget https://tqi-public.s3.us-east-2.amazonaws.com/distros/acecast-v4.0.2%2Blinu
 tar -xf acecast-v4.0.2+linux.x86_64.haswell.nvhpc24.3.tar.gz
 
 进入到/home/qixiang/sunhh/LIBRARIES/acecast-v4.0.2/acecast 其中run下面就是运行wrf的必要文件
-####################### 注意 把**lincense 放到这个run里面**，如果过期了，就要替换否则无法运行
-没有lincense或者过期，运行显示
+####################### 注意 把**名为ex.acecast-trial.lic的许可文件放到这个run里面**，如果过期了，就要替换否则无法运行,这个是去他们网站申请的，会发到邮箱
+https://acecast-docs.readthedocs.io/en/latest/InstallationGuide.html#acquirealicense
+然后写入环境变量export RLM_LICENSE=$acecast_dir/run/acecast-trial.lic
+没有许可文件或者过期，运行显示
 <img width="757" height="463" alt="image" src="https://github.com/user-attachments/assets/5ef2d5ad-0a6d-4764-a1dd-1ad6ba0dbfcd" />
 查看rsl.error.0000显示
 <img width="451" height="293" alt="image" src="https://github.com/user-attachments/assets/e1f314f5-6f20-4773-b005-99769688054e" />
